@@ -64,7 +64,7 @@ guidebook as the source. My prototype implements all seven."
 
 ## Slide 3 — The Big Picture (Architecture)
 
-**[SLIDE]** — paste the diagram from `docs/DESIGN.md` §2. Three pillars labelled:
+**[SLIDE]** — paste **`docs/architecture.png`** (ready-made diagram). Three pillars labelled:
 - **Knowledge base (RAG):** ingest → chunk → embed → FAISS
 - **Pluggable LLM:** mock / Gemini / Groq / Claude / Ollama
 - **Evaluate → Improve loop:** with a stopping rule
