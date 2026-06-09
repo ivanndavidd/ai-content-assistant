@@ -1,0 +1,22 @@
+# --- Core (required) ---
+pypdf>=4.0.0                 # PDF text extraction for the knowledge base
+python-dotenv>=1.0.0         # load API keys from a local .env file
+
+# --- RAG: local embeddings + vector store ---
+sentence-transformers>=2.2.2  # local embedding model (all-MiniLM-L6-v2)
+faiss-cpu>=1.7.4              # local vector index for similarity search
+numpy>=1.24.0
+
+# --- LLM providers (all optional; app runs in mock mode without any) ---
+# Install only the one you want to use:
+google-genai>=1.0.0          # Google Gemini  (free tier)   -> provider=gemini
+groq>=0.9.0                  # Groq           (free tier)   -> provider=groq
+anthropic>=0.39.0            # Claude API                   -> provider=claude
+# Ollama needs no Python package (local HTTP server)         -> provider=ollama
+
+# --- Optional UI ---
+streamlit>=1.30.0            # simple demo interface (not a "full UI")
+
+# --- Optional web research (Module 7) ---
+# firecrawl-py>=1.0.0        # uncomment if you wire a real Firecrawl integration
+requests>=2.31.0

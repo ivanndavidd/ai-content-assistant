@@ -1,0 +1,8 @@
+# Streamlit settings for this demo.
+# Disable the module file-watcher so it stops scanning heavy ML libraries
+# (transformers/torch) and spamming harmless import warnings.
+[server]
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
